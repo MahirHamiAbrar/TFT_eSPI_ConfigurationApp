@@ -1,0 +1,658 @@
+/* ============================================================================
+   Legacy Dark Theme
+   Original dark theme from TFT_eSPI Configuration Tool
+   ============================================================================ */
+
+/* ========================================
+   Global Styles
+   ======================================== */
+
+* {
+    font-family: "Inter", "Segoe UI", "SF Pro Display", "Helvetica Neue", sans-serif;
+    font-size: 13px;
+}
+
+QMainWindow {
+    background-color: #0F172A;
+}
+
+QWidget {
+    background-color: transparent;
+    color: #F8FAFC;
+}
+
+/* ========================================
+   Menu Bar
+   ======================================== */
+
+QMenuBar {
+    background-color: #1E293B;
+    color: #F8FAFC;
+    border-bottom: 1px solid #334155;
+    padding: 4px 8px;
+    spacing: 4px;
+}
+
+QMenuBar::item {
+    background-color: transparent;
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+
+QMenuBar::item:selected {
+    background-color: #475569;
+}
+
+QMenuBar::item:pressed {
+    background-color: #1E3A5F;
+}
+
+QMenu {
+    background-color: #1E293B;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    padding: 6px;
+}
+
+QMenu::item {
+    padding: 8px 32px 8px 16px;
+    border-radius: 4px;
+    margin: 2px 4px;
+}
+
+QMenu::item:selected {
+    background-color: #334155;
+}
+
+QMenu::separator {
+    height: 1px;
+    background-color: #475569;
+    margin: 6px 12px;
+}
+
+QMenu::indicator {
+    width: 16px;
+    height: 16px;
+    margin-left: 8px;
+}
+
+/* ========================================
+   Tool Bar
+   ======================================== */
+
+QToolBar {
+    background-color: #1E293B;
+    border-bottom: 1px solid #334155;
+    padding: 8px 12px;
+    spacing: 8px;
+}
+
+QToolBar::separator {
+    width: 1px;
+    background-color: #334155;
+    margin: 4px 8px;
+}
+
+/* ========================================
+   Status Bar
+   ======================================== */
+
+QStatusBar {
+    background-color: #1E293B;
+    color: #CBD5E1;
+    border-top: 1px solid #334155;
+    padding: 4px 12px;
+}
+
+QStatusBar::item {
+    border: none;
+}
+
+/* ========================================
+   Push Buttons
+   ======================================== */
+
+QPushButton {
+    background-color: #3B82F6;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-weight: 600;
+    min-height: 20px;
+}
+
+QPushButton:hover {
+    background-color: #60A5FA;
+}
+
+QPushButton:pressed {
+    background-color: #2563EB;
+}
+
+QPushButton:disabled {
+    background-color: #334155;
+    color: #64748B;
+}
+
+/* Secondary button style */
+QPushButton[secondary="true"] {
+    background-color: #334155;
+    color: #F8FAFC;
+    border: 1px solid #475569;
+}
+
+QPushButton[secondary="true"]:hover {
+    background-color: #475569;
+    border-color: #3B82F6;
+}
+
+/* Toolbar buttons */
+QToolBar QPushButton {
+    background-color: #334155;
+    color: #F8FAFC;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    padding: 6px 14px;
+    font-weight: 500;
+}
+
+QToolBar QPushButton:hover {
+    background-color: #475569;
+    border-color: #3B82F6;
+}
+
+QToolBar QPushButton:pressed {
+    background-color: #1E3A5F;
+}
+
+/* Theme toggle button */
+QPushButton#themeToggle {
+    background-color: #334155;
+    color: #F8FAFC;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 16px;
+}
+
+QPushButton#themeToggle:hover {
+    background-color: #475569;
+    border-color: #8B5CF6;
+}
+
+/* ========================================
+   Tool Buttons
+   ======================================== */
+
+QToolButton {
+    background-color: transparent;
+    border: none;
+    border-radius: 6px;
+    padding: 6px;
+}
+
+QToolButton:hover {
+    background-color: #475569;
+}
+
+QToolButton:pressed {
+    background-color: #1E3A5F;
+}
+
+/* ========================================
+   Tab Widget
+   ======================================== */
+
+QTabWidget::pane {
+    background-color: #1E293B;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    margin-top: -1px;
+}
+
+QTabBar {
+    background-color: transparent;
+}
+
+QTabBar::tab {
+    background-color: #1E293B;
+    color: #CBD5E1;
+    border: 1px solid transparent;
+    border-bottom: none;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    padding: 10px 20px;
+    margin-right: 4px;
+    font-weight: 500;
+}
+
+QTabBar::tab:selected {
+    background-color: #334155;
+    color: #F8FAFC;
+    border: 1px solid #475569;
+    border-bottom: 1px solid #334155;
+}
+
+QTabBar::tab:hover:!selected {
+    background-color: #475569;
+    color: #F8FAFC;
+}
+
+/* ========================================
+   Group Box
+   ======================================== */
+
+QGroupBox {
+    background-color: #1E293B;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    margin-top: 16px;
+    padding: 16px;
+    padding-top: 24px;
+    font-weight: 600;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    left: 16px;
+    top: 4px;
+    color: #E2E8F0;
+    background-color: #1E293B;
+    padding: 2px 8px;
+    font-weight: 600;
+}
+
+/* ========================================
+   Scroll Area
+   ======================================== */
+
+QScrollArea {
+    background-color: transparent;
+    border: none;
+}
+
+QScrollArea > QWidget > QWidget {
+    background-color: transparent;
+}
+
+QScrollBar:vertical {
+    background-color: #1E293B;
+    width: 12px;
+    border-radius: 6px;
+    margin: 2px;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #475569;
+    border-radius: 5px;
+    min-height: 30px;
+    margin: 2px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #64748B;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+QScrollBar:horizontal {
+    background-color: #1E293B;
+    height: 12px;
+    border-radius: 6px;
+    margin: 2px;
+}
+
+QScrollBar::handle:horizontal {
+    background-color: #475569;
+    border-radius: 5px;
+    min-width: 30px;
+    margin: 2px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background-color: #64748B;
+}
+
+QScrollBar::add-line:horizontal,
+QScrollBar::sub-line:horizontal {
+    width: 0px;
+}
+
+/* ========================================
+   Input Fields
+   ======================================== */
+
+QLineEdit {
+    background-color: #1E293B;
+    color: #F8FAFC;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    padding: 8px 12px;
+    selection-background-color: #3B82F6;
+    selection-color: #FFFFFF;
+}
+
+QLineEdit:focus {
+    border-color: #3B82F6;
+    border-width: 2px;
+    padding: 7px 11px;
+}
+
+QLineEdit:disabled {
+    background-color: #334155;
+    color: #64748B;
+}
+
+QLineEdit::placeholder {
+    color: #64748B;
+}
+
+/* ========================================
+   Combo Box
+   ======================================== */
+
+QComboBox {
+    background-color: #1E293B;
+    color: #F8FAFC;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    padding: 8px 12px;
+    padding-right: 32px;
+    min-height: 20px;
+}
+
+QComboBox:hover {
+    border-color: #3B82F6;
+}
+
+QComboBox:focus {
+    border-color: #3B82F6;
+    border-width: 2px;
+    padding: 7px 11px;
+    padding-right: 31px;
+}
+
+QComboBox::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: center right;
+    width: 32px;
+    border: none;
+}
+
+QComboBox::down-arrow {
+    width: 12px;
+    height: 12px;
+    image: none;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top: 6px solid #CBD5E1;
+}
+
+QComboBox QAbstractItemView {
+    background-color: #1E293B;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    padding: 4px;
+    selection-background-color: #3B82F6;
+    selection-color: #FFFFFF;
+    outline: none;
+}
+
+QComboBox QAbstractItemView::item {
+    padding: 8px 12px;
+    border-radius: 4px;
+    min-height: 20px;
+}
+
+QComboBox QAbstractItemView::item:hover {
+    background-color: #334155;
+}
+
+/* ========================================
+   Spin Box
+   ======================================== */
+
+QSpinBox {
+    background-color: #1E293B;
+    color: #F8FAFC;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    padding: 8px 12px;
+    padding-right: 24px;
+}
+
+QSpinBox:focus {
+    border-color: #3B82F6;
+    border-width: 2px;
+}
+
+QSpinBox::up-button,
+QSpinBox::down-button {
+    width: 20px;
+    border: none;
+    background-color: transparent;
+}
+
+QSpinBox::up-button:hover,
+QSpinBox::down-button:hover {
+    background-color: #475569;
+}
+
+QSpinBox::up-arrow {
+    width: 8px;
+    height: 8px;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-bottom: 5px solid #CBD5E1;
+}
+
+QSpinBox::down-arrow {
+    width: 8px;
+    height: 8px;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top: 5px solid #CBD5E1;
+}
+
+/* ========================================
+   Check Box
+   ======================================== */
+
+QCheckBox {
+    color: #F8FAFC;
+    spacing: 8px;
+}
+
+QCheckBox::indicator {
+    width: 18px;
+    height: 18px;
+    border: 2px solid #475569;
+    border-radius: 4px;
+    background-color: #1E293B;
+}
+
+QCheckBox::indicator:hover {
+    border-color: #3B82F6;
+}
+
+QCheckBox::indicator:checked {
+    background-color: #3B82F6;
+    border-color: #3B82F6;
+    image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBvbHlsaW5lIHBvaW50cz0iMjAgNiA5IDE3IDQgMTIiPjwvcG9seWxpbmU+PC9zdmc+);
+}
+
+QCheckBox::indicator:checked:hover {
+    background-color: #60A5FA;
+    border-color: #60A5FA;
+}
+
+QCheckBox:disabled {
+    color: #64748B;
+}
+
+QCheckBox::indicator:disabled {
+    background-color: #334155;
+    border-color: #334155;
+}
+
+/* ========================================
+   Labels
+   ======================================== */
+
+QLabel {
+    color: #F8FAFC;
+    background-color: transparent;
+}
+
+QLabel[secondary="true"] {
+    color: #CBD5E1;
+}
+
+QLabel[heading="true"] {
+    font-size: 16px;
+    font-weight: 600;
+    color: #F8FAFC;
+}
+
+/* ========================================
+   Text Edit
+   ======================================== */
+
+QTextEdit {
+    background-color: #1E293B;
+    color: #F8FAFC;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    padding: 12px;
+    font-family: "JetBrains Mono", "Cascadia Code", "Fira Code", "Source Code Pro", monospace;
+    font-size: 12px;
+    selection-background-color: #3B82F6;
+    selection-color: #FFFFFF;
+}
+
+QTextEdit:focus {
+    border-color: #3B82F6;
+}
+
+/* ========================================
+   List Widget
+   ======================================== */
+
+QListWidget {
+    background-color: #1E293B;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    padding: 4px;
+    outline: none;
+}
+
+QListWidget::item {
+    padding: 10px 12px;
+    border-radius: 6px;
+    margin: 2px;
+}
+
+QListWidget::item:hover {
+    background-color: #334155;
+}
+
+QListWidget::item:selected {
+    background-color: #3B82F6;
+    color: #FFFFFF;
+}
+
+/* ========================================
+   Splitter
+   ======================================== */
+
+QSplitter::handle {
+    background-color: #475569;
+}
+
+QSplitter::handle:horizontal {
+    width: 2px;
+}
+
+QSplitter::handle:vertical {
+    height: 2px;
+}
+
+QSplitter::handle:hover {
+    background-color: #3B82F6;
+}
+
+/* ========================================
+   Frame
+   ======================================== */
+
+QFrame {
+    background-color: transparent;
+}
+
+QFrame[frameShape="4"] {
+    /* HLine */
+    background-color: #475569;
+    max-height: 1px;
+}
+
+QFrame[frameShape="5"] {
+    /* VLine */
+    background-color: #475569;
+    max-width: 1px;
+}
+
+/* ========================================
+   Dialog
+   ======================================== */
+
+QDialog {
+    background-color: #0F172A;
+}
+
+QDialogButtonBox {
+    button-layout: 0;
+}
+
+/* ========================================
+   Message Box
+   ======================================== */
+
+QMessageBox {
+    background-color: #0F172A;
+}
+
+QMessageBox QLabel {
+    color: #F8FAFC;
+    font-size: 14px;
+}
+
+/* ========================================
+   File label (custom)
+   ======================================== */
+
+QLabel#fileLabel {
+    color: #CBD5E1;
+    font-weight: 600;
+    font-size: 12px;
+    padding: 4px 8px;
+    background-color: #334155;
+    border-radius: 4px;
+}
+
+/* ========================================
+   Tooltip
+   ======================================== */
+
+QToolTip {
+    background-color: #1E293B;
+    color: #F8FAFC;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    padding: 8px 12px;
+    font-size: 12px;
+}
